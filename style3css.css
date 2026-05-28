@@ -1,0 +1,47 @@
+body {
+  background-color: #FF69B4; 
+  margin: 0;
+  padding: 0;
+  font-family: 'Lobster'
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  gap: 100px; 
+}
+
+.titulo-fotos {
+  font-size: 50px;
+  color: black;
+  margin: 0;
+}
+
+.links a {
+  font-size: 32px;
+  color: black;
+  text-decoration: none;
+  margin-right: 60px;
+  text-transform: uppercase;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 20px; 
+  padding: 20px 40px;
+}
+
+.galeria img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+.footer-morada {
+  background-color: #C370C3
+  height: 60px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}

@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #4c3892;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header {
+    background: linear-gradient(
+        90deg,
+        rgba(203, 18, 133, 1) 0%,
+        rgba(80, 49, 145, 1) 70%
+    );
+}
+
+.menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    color: #ffffff;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.menu .navbar ul {
+    list-style: none;
+}
+
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+}
+
+.menu .navbar ul li a {
+    font-size: 18px;
+    padding: 20px;
+    color: #be0e34;
+    display: block;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.menu .navbar ul li a:hover {
+    color: #4c3892;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 25px;
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+.contenido {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    padding: 120px 100px 40px 100px;
+    align-items: flex-start;
+    background-color: #d8b4fe;
+    min-height: calc(100vh - 80px);
+}
+
+.foto-banda {
+    width: 420px;
+    height: 420px;
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+.cuadro-nombres {
+    border: 4px por 4px #000;
+    padding: 15px 30px;
+    text-align: center;
+    width: fit-content;
+    background-color: #d8a1d8;
+}
+
+.cuadro-nombres p {
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1.3;
+    color: #000;
+    margin: 5px 0;
+    font-family:´Metal Mania´,cursive;
+    -webkit-text-stroke: 1px black;
+}
+
+.columna-der {
+    font-family: 'Comic Sans MS', cursive;
+    font-size: 28px;
+    color: #000;
+    text-align: center;
+    line-height: 1.4;
+    -webkit-text-stroke: 1px black;
+}
+
+.columna-der p {
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1.5;
+    color: #000;
+    text-transform: uppercase;
+    margin: -100px;
+    font-family: 'Comic Sans MS', cursive;
+}

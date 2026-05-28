@@ -1,0 +1,81 @@
+/* Fondo y configuración general */
+body {
+  background-color: #C370C3; /* Morado de fondo */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Barra rosa de arriba */
+.barra-rosa {
+  background-color: #FF69B4;
+  height: 40px;
+  width: 100%;
+}
+
+/* Menú: "canciones" + INICIO FOTOS CANCIONES */
+.menu {
+  display: flex;
+  align-items: center;
+  padding: 20px 60px;
+  gap: 80px; /* Espacio entre "canciones" y el menú */
+}
+
+.titulo-canciones {
+  font-family: 'Lobster', cursive;
+  font-size: 55px;
+  color: black;
+  margin: 0;
+}
+
+.links a {
+  font-family: 'Lobster', cursive;
+  font-size: 32px;
+  color: black;
+  text-decoration: none;
+  margin-right: 50px;
+  text-transform: uppercase;
+}
+
+.links a:hover {
+  opacity: 0.7; /* Efecto al pasar el mouse */
+}
+
+/* Contenido principal */
+.contenido {
+  padding: 0 60px;
+}
+
+.subtitulo {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 28px;
+  text-align: center;
+  color: white;
+  margin: 20px 0 40px 0;
+  font-weight: 400;
+}
+
+/* Lista de canciones */
+.lista-canciones {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.lista-canciones ol {
+  list-style-position: inside;
+  padding: 0;
+}
+
+.lista-canciones li {
+  margin-bottom: 25px;
+}
+
+.nombre-cancion {
+  font-weight: bold;
+  text-transform: uppercase;
+}

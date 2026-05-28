@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ac296a;
+    font-family: 'Fredoka', sans-serif;
+    min-height: 100vh;
+    border-bottom: 20px solid #8A7DFB;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+}
+
+.titulo {
+    font-family: 'Fascinate Inline', cursive;
+    font-size: 4rem;
+    color: #000;
+    text-transform: lowercase;
+    letter-spacing: -2px;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav a {
+    font-family: 'Fascinate Inline', cursive;
+    font-size: 2.2rem;
+    color: #000;
+    text-decoration: none;
+    text-transform: lowercase;
+    transition: 0.2s;
+}
+
+.nav a:hover {
+    color: #aa3333;
+    transform: scale(1.1);
+}
+
+.nav a.activo {
+    color: #000;
+    text-decoration: underline;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px 50px 60px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border: 3px solid #000;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+    
+    .titulo {
+        font-size: 3rem;
+    }
+    
+    .nav {
+        gap: 20px;
+    }
+    
+    .nav a {
+        font-size: 1.5rem;
+    }
+    
+    .galeria {
+        padding: 20px;
+    }
+    
+    .galeria img {
+        width: 280px;
+        height: 280px;
+    }
+}
